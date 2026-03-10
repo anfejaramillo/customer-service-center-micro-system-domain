@@ -1,0 +1,1 @@
+DB_SCRIPT.sql has the script to create a database
